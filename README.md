@@ -10,6 +10,6 @@ Official website for IOM Integration Services — a Nigerian technology solution
 **Contact**
 - Location: Gombe, Nigeria
 - Phone: +234 703 093 6420
-- Email: iom.integration@gmail.com
+- Email: imudashir@hotmail.com
 
 **Website demo:** This repository contains the static site used for GitHub Pages.
